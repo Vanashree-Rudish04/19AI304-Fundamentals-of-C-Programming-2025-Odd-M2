@@ -56,6 +56,7 @@
 ### Step 11:
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -87,6 +88,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1391" height="302" alt="image" src="https://github.com/user-attachments/assets/c41c7ff0-dde2-4ae1-bde4-81048a77b66b" />
 
@@ -121,6 +123,7 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -138,6 +141,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1385" height="309" alt="c module 7" src="https://github.com/user-attachments/assets/ea2da6de-748a-4dd1-9db9-37b3eec252c3" />
 
@@ -183,6 +187,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -214,6 +219,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1395" height="303" alt="image" src="https://github.com/user-attachments/assets/dc12c95d-d1a3-46bb-8e32-89ef921ea1e8" />
 
@@ -264,6 +270,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -300,6 +307,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1901" height="293" alt="image" src="https://github.com/user-attachments/assets/e4851885-b744-4b3d-9c47-d6b4705d12ad" />
 
@@ -356,6 +364,7 @@ int main(void) {
 ### Step 8:
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -385,6 +394,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1899" height="330" alt="image" src="https://github.com/user-attachments/assets/e848d3d7-c8c9-4b47-8a83-bf1b94101c35" />
 
